@@ -1,0 +1,8 @@
+
+{
+  "name": "RIF-Stages",
+  "description": "A comprehensive intern management platform for Group RIF, handling applications, HR validation, automated onboarding, and final evaluations with AI-powered document generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
